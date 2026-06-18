@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "google-voices"
+version = "0.1.0"
+description = "Google Cloud Speech-to-Text and Text-to-Speech CLI tools"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "google-cloud-speech>=2.27",
+    "google-cloud-texttospeech>=2.17",
+]
+
+[project.scripts]
+stt = "google_voices.stt.cli:main"
+tts = "google_voices.tts.cli:main"
+tts-voices = "google_voices.tts_voices.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-mock>=3.14",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/google_voices"]

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# uv
+.python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Credentials — never commit service account keys or env files
+*.json
+.env
+
+# Generated audio output
+*.wav
+*.mp3
+*.ogg
